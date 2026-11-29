@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import LessonPage from './lesson/LessonPage.jsx'
 import HomePage from './pages/HomePage.jsx'
 
 function Placeholder({ title }) {
@@ -11,7 +12,7 @@ export function AppRoutes() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/dashboard" element={<Placeholder title="Dashboard" />} />
-      <Route path="/learn/:language/:lessonId" element={<Placeholder title="Lesson" />} />
+      <Route path="/learn/:language/:lessonId" element={<LessonPage />} />
       <Route path="/admin" element={<Placeholder title="Admin" />} />
     </Routes>
   )
